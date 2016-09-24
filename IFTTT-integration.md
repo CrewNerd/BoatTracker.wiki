@@ -15,7 +15,7 @@ To use the IFTTT maker channel, you also need to know the name of each trigger t
 
 *data3* - the name of the door where the boat was detected
 
-## boat_in - sent when a boat is seen leaving the boathouse
+## boat_in - sent when a boat is seen entering the boathouse
 *data1* - the timestamp for the event
 
 *data2* - the name of the boat
